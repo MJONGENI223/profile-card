@@ -1,0 +1,33 @@
+.profile-card {
+  background-color: lavender; 
+  color: white; 
+  border-radius: 10px;
+  padding: 16px;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  margin: 10px;
+}
+  
+  .profile-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 16px;
+  }
+  
+  h2 {
+    margin: 0;
+    color: #333;
+  }
+  
+  h4 {
+    margin: 4px 0;
+    color: #777;
+  }
+  
+  p {
+    color: #555;
+    font-size: 14px;
+  }
